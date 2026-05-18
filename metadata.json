@@ -1,0 +1,12 @@
+{
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ],
+  "name": "AgroNova",
+  "description": "An AI-powered agricultural assistant for local farmers, providing market trends, weather alerts, and crop strategies.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
